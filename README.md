@@ -1,212 +1,162 @@
 
-## Hi there 👋
+<!-- PROFILE README -->
 
-<!--
-**Shubham81178/Shubham81178** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Shubham Landge</h1>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-```{=html}
-<!--
-PROFILE README SETUP
-1. Create a PUBLIC GitHub repository whose name exactly matches your GitHub username.
-2. Add this file as README.md in the repository root.
-3. Replace YOUR_GITHUB_USERNAME and YOUR_LINKEDIN_URL below.
-4. Update project links as you publish your projects.
--->
-```
-```{=html}
-<h1 align="center">
-```
-Hi, I'm Shubham Landge 👋
-```{=html}
-</h1>
-```
-```{=html}
 <h3 align="center">
-```
-Aspiring Software Developer \| Python \| Web Development \| Data
-Analytics
-```{=html}
+Aspiring Software Developer | Python Developer | Data Analytics Enthusiast
 </h3>
-```
-```{=html}
+
 <p align="center">
-```
-`<a href="https://github.com/YOUR_GITHUB_USERNAME">`{=html}
-`<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />`{=html}
-`</a>`{=html}
-`<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers">`{=html}
-`<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=social" alt="GitHub followers" />`{=html}
-`</a>`{=html}
-```{=html}
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+my+GitHub+Profile!;Python+Developer;Web+Development+Learner;Data+Analytics+Enthusiast;Always+Learning+New+Things!&center=true&width=600&height=50&color=36BCF7&size=22">
 </p>
-```
 
-------------------------------------------------------------------------
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shubham81178&label=Profile%20Views&color=blue&style=flat" />
+</p>
 
-## 🙋‍♂️ About Me
+---
 
--   🎓 BCS graduate from Deogiri College, Chhatrapati Sambhajinagar.
--   💻 Interested in software development, Python, web technologies, and
-    data analytics.
--   🌱 Currently learning and improving my skills in Python, SQL, Power
-    BI, Pandas, and JavaScript.
--   🚀 Building practical projects to strengthen my development skills.
--   ⚡ Strength: I learn new things quickly.
--   🗣️ Languages: Marathi, Hindi, and English.
+## 👨‍💻 About Me
 
-## 🧰 Tech Stack & Tools
+- 🎓 BCS Graduate from Deogiri College, Chhatrapati Sambhajinagar.
+- 💻 Interested in Software Development and Data Analytics.
+- 🐍 Learning Python Programming and OOP Concepts.
+- 🌐 Interested in Web Development.
+- 📊 Exploring Power BI, Excel, SQL and Pandas.
+- 🚀 Building real-world projects to improve my skills.
+- ⚡ Strength: I learn new things quickly.
+- 🌱 Always ready to learn new technologies.
+
+---
+
+## 🛠️ Technical Skills
 
 ### Programming Languages
-
-```{=html}
 <p>
-```
-`<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />`{=html}
-`<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />`{=html}
-`<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=python,php,js" />
 </p>
-```
-### Web Development
 
-```{=html}
+### Frontend Development
 <p>
-```
-`<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />`{=html}
-`<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=html,css" />
 </p>
-```
-### Database, Data & Tools
 
-```{=html}
+### Database
 <p>
-```
-`<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />`{=html}
-`<img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />`{=html}
-`<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />`{=html}
-`<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />`{=html}
-`<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />`{=html}
-`<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />`{=html}
-`<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />`{=html}
-```{=html}
+<img src="https://skillicons.dev/icons?i=mysql" />
 </p>
-```
-## 🚀 Featured Projects
+
+### Tools & Technologies
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,git,github" />
+</p>
+
+### Data Analytics
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+</p>
+
+---
+
+## 🚀 My Projects
 
 ### 🌾 Smart Farmer Portal
-
-A farmer-focused web application planned with bilingual Marathi and
-English support.
-
--   **Planned technologies:** HTML, CSS, JavaScript, Python, and MySQL.
--   **Goal:** Create a simple digital portal with useful features for
-    farmers.
--   **Repository:** Add your project repository link here.
+- Farmer-focused web application.
+- Marathi and English language support.
+- Technologies: HTML, CSS, JavaScript, Python, MySQL.
 
 ### 📊 Sales Analysis Dashboard
+- Sales data analysis and visualization.
+- Tool: Power BI Desktop.
 
-A beginner-level data analytics project using Power BI.
+### 🏦 Python Bank Management System
+- Account management.
+- Deposit and withdrawal.
+- Balance enquiry and transaction history.
+- Technology: Python.
 
--   **Focus:** Explore sales data and present insights through reports
-    and visualizations.
--   **Tool:** Power BI Desktop.
--   **Repository:** Add your project repository link here.
+---
 
-### 🐍 Python Practice
+## 📚 Currently Learning
 
-A collection of Python basics, problem-solving exercises, and learning
-examples.
+- Python Advanced Concepts
+- Object-Oriented Programming
+- SQL and MySQL
+- Pandas Library
+- Power BI
+- Data Analytics
+- JavaScript
+- Git and GitHub
 
--   **Topics:** Variables, conditions, loops, functions, collections,
-    and OOP.
--   **Repository:** Add your Python practice repository link here.
+---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
-```{=html}
 <p align="center">
-```
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />`{=html}
-```{=html}
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Shubham81178&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubham81178&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />`{=html}
-```{=html}
-</p>
-```
-## 🏆 GitHub Achievements
 
-```{=html}
-<p align="center">
-```
-`<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies" />`{=html}
-```{=html}
-</p>
-```
-## 📅 Contribution Activity
+---
 
-```{=html}
-<p align="center">
-```
-`<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />`{=html}
-```{=html}
-</p>
-```
-## 🎯 2026 Learning Goals
+## 🔥 GitHub Contribution Streak
 
--   [ ] Strengthen Python fundamentals and OOP.
--   [ ] Practice SQL and database queries.
--   [ ] Build and publish the Smart Farmer Portal.
--   [ ] Complete a Power BI sales dashboard.
--   [ ] Improve problem-solving and Git/GitHub workflow.
--   [ ] Contribute to beginner-friendly open-source projects.
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Shubham81178&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Shubham81178&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubham81178&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🎯 My 2026 Goals
+
+- [ ] Become a skilled Python Developer.
+- [ ] Improve problem-solving skills.
+- [ ] Build professional software projects.
+- [ ] Complete Data Analytics projects.
+- [ ] Improve SQL and Power BI skills.
+- [ ] Contribute to Open Source Projects.
+- [ ] Get an opportunity in the IT industry.
+
+---
 
 ## 🤝 Connect With Me
 
-```{=html}
-<p>
-```
-`<a href="https://github.com/YOUR_GITHUB_USERNAME">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />`{=html}
-`</a>`{=html} `<a href="YOUR_LINKEDIN_URL">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}
-`</a>`{=html}
-```{=html}
+<p align="left">
+<a href="https://github.com/Shubham81178">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/" >
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 </p>
-```
 
-------------------------------------------------------------------------
+📧 Email: Shubhamlandge8117@gmail.com
 
-```{=html}
-<p align="center">
-```
-`<i>`{=html}"Learning every day, building step by step, and improving
-continuously."`</i>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-⭐ Thank you for visiting my GitHub profile! ⭐
-```{=html}
-</p>
-```
->>>>>>> 5714b2d (readme.md update)
+---
+
+<h3 align="center">
+💡 "Keep Learning, Keep Building, Keep Growing!"
+</h3>
+
+<h4 align="center">
+⭐ Thank You For Visiting My GitHub Profile! ⭐
+</h4>
